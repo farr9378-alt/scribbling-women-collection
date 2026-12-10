@@ -72,20 +72,25 @@ Edited Text
 
 Paste your edited transcription here.
 
-Use footnote markers within the text to indicate annotations and provide explanatory notes at the bottom of the transcription.
+Footnote Format Example
 
-Example
+Type the following in your transcription:
 
-"I have often felt reluctant to publish my writings, fearing the judgment of the public."1
+"I have often felt reluctant to publish my writings, fearing the judgment of the public."[^1]
+Then add the matching footnote in the Footnotes section:
 
-Example Footnote
-
+[^1]: Many nineteenth-century women writers expressed concerns about public authorship because cultural expectations associated intellectual and professional ambition with men rather than women. This tension is often discussed in relation to the ideology of separate spheres. Source: [citation].
 Your Edited Text
 
 [Begin transcription here.]
 
 Footnotes
 
+[^1]: [Annotation text.]
+[^2]: [Annotation text.]
+[^3]: [Annotation text.]
+[^4]: [Annotation text.]
+[^5]: [Annotation text.]
 Add additional footnotes as needed.
 
 Keywords
