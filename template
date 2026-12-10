@@ -1,0 +1,148 @@
+Repository File Name
+
+Save your file using a shortened version of the text title in lowercase with hyphens replacing spaces.
+
+Example
+
+Letter to Mrs. Mason by Lydia Maria Child
+
+Filename: letter-to-mrs-mason.md
+
+Guidelines
+
+Use lowercase letters.
+Replace spaces with hyphens (-).
+Remove punctuation except hyphens.
+Keep filenames concise and recognizable.
+Do not include the author's name in the filename, since files are already organized within author folders.
+Metadata
+
+Edit the values below to match your text and contribution.
+
+---
+title: "[TEXT TITLE]"
+author: "[AUTHOR NAME]"
+editors:
+  - "[STUDENT NAME]"
+publication: "[ORIGINAL PUBLICATION TITLE]"
+publication_date: "[DATE OF PUBLICATION]"
+keywords:
+  - "[KEYWORD 1]"
+  - "[KEYWORD 2]"
+  - "[KEYWORD 3]"
+---
+[TEXT TITLE]
+
+Author: [AUTHOR NAME]
+
+Editor(s): [YOUR NAME(S)]
+
+Original Publication: [PUBLICATION TITLE]
+
+Publication Date: [DATE]
+
+Keywords: [KEYWORD 1], [KEYWORD 2], [KEYWORD 3]
+
+Editorial Introduction
+
+Write a 300–500 word introduction that:
+
+Introduces the author.
+Explains her historical and literary significance.
+Describes the original publication venue.
+Provides relevant historical and cultural context.
+Explains how the text contributes to the archive's focus on women writers and authorship.
+Source Information
+
+Author: [AUTHOR NAME]
+
+Title: [TEXT TITLE]
+
+Original Publication: [PUBLICATION TITLE]
+
+Publication Date: [DATE]
+
+Page Numbers: [PAGES]
+
+Digital Source: [DATABASE / ARCHIVE]
+
+URL: [LINK]
+
+Edited Text
+
+Paste your edited transcription here.
+
+Use footnote markers within the text to indicate annotations and provide explanatory notes at the bottom of the transcription.
+
+Example
+
+"I have often felt reluctant to publish my writings, fearing the judgment of the public."1
+
+Example Footnote
+
+Your Edited Text
+
+[Begin transcription here.]
+
+Footnotes
+
+Add additional footnotes as needed.
+
+Keywords
+
+Select 2–4 keywords from the class's controlled vocabulary.
+
+Keyword 1
+Keyword 2
+Keyword 3
+Keyword 4
+Works Cited
+
+Include:
+
+The original source text.
+Sources used for annotations.
+Biographical and historical research sources.
+Format citations according to MLA guidelines.
+
+Example
+
+Author Last Name, First Name. Title of Text. Publication Title, date, page numbers.
+
+Editorial Notes
+
+Editorial Practices
+
+Briefly note any relevant editorial decisions, including:
+
+OCR corrections
+Difficult readings
+Publication irregularities
+Standardization decisions (if any)
+Transcription Challenges
+
+(Optional)
+
+Document uncertainties, textual issues, or questions that arose during the editing process.
+
+Examples:
+
+Unclear word or damaged text
+Possible printing error
+Variant spelling retained
+Uncertain publication information
+Contributor Statement
+
+This edition was prepared for the Women Writers on Authorship digital recovery project.
+
+Editor(s): [NAME(S)]
+
+Course: [COURSE TITLE]
+
+Institution: SUNY Fredonia
+
+Semester: [SEMESTER AND YEAR]
+
+Footnotes
+
+Many nineteenth-century women writers expressed concerns about public authorship because cultural expectations associated intellectual and professional ambition with men rather than women. This tension is often discussed in relation to the ideology of separate spheres. Source: [citation]. 
